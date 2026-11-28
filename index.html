@@ -26,12 +26,13 @@
 		<p>At Digital Health Team, I am developing ML algorithms for monitoring <a href="https://news.samsung.com/global/samsung-expands-global-availability-of-sleep-apnea-feature-on-galaxy-watch-series">Sleep Apnea</a> and <a href="https://www.samsung.com/us/support/answer/ANS10003657/">Sleep Staging</a>. I am also working on health foundation models for diverse health-related downstream tasks using wearable sensor data. I am part of Samsung Sponsored Research collaboration with MIT Media Lab, which includes projects on <a href="https://www.media.mit.edu/projects/sleep-entrainment/overview/">Sleep Entrainment</a> and <a href="https://www.media.mit.edu/projects/AC-sleep-study/overview/">Digital Biomarkers for Sleep</a>.</p>
 		<p>Previously, I completed my Master's degree at <a href="https://gsds.snu.ac.kr/">Seoul National University Graduate School of Data Science</a>, where I was advised by Prof. <a href="https://aiot.snu.ac.kr/">Hyung-Sin Kim</a> and co-advised by Prof. <a href="https://biomed.snu.ac.kr/en/research-faculty/faculty?mode=view&profidx=23">Hyun-woo Shin</a> from Seoul National University College of Medicine.</p>
     <p>Before that, I received a Bachelor's degree in Biology and Business Administration from <a href="https://cls.snu.ac.kr/en/">Seoul National University</a>.</p> -->
-    <p>I am a PhD student in the <a href="https://hest.ethz.ch/">Department of Health Sciences and Technology</a> at ETH Zurich, under the supervision of Prof. Catherine Jutzeler at the <a href="https://bmds.ethz.ch/">Biomedical Data Science Lab</a>. My doctoral research focuses on integrating smart glasses for developing Multimodal AI for ICU Clinical Decision Support.</p>
-    <p>My research interests lie in developing machine learning models for monitoring and improving general health, with a particular focus on explainability. Previously, I was an ML Engineer on the <a href="https://developer.samsung.com/health">Digital Health Team</a> at Samsung Electronics, where I developed algorithms for <a href="https://news.samsung.com/global/samsung-expands-global-availability-of-sleep-apnea-feature-on-galaxy-watch-series">Sleep Apnea</a> detection and <a href="https://www.samsung.com/us/support/answer/ANS10003657/">Sleep Staging</a>, and worked on health foundation models for diverse downstream tasks using wearable sensor data. I was also part of a Samsung-sponsored research collaboration with MIT Media Lab on <a href="https://www.media.mit.edu/projects/sleep-entrainment/overview/">Sleep Entrainment</a> and <a href="https://www.media.mit.edu/projects/AC-sleep-study/overview/">Digital Biomarkers for Sleep</a>.</p>
+    <p>I am a PhD student in the <a href="https://hest.ethz.ch/">Department of Health Sciences and Technology</a> at ETH Zürich, under the supervision of Prof. Catherine Jutzeler at the <a href="https://bmds.ethz.ch/">Biomedical Data Science Lab</a>.</p>
+    <p>My doctoral research focuses on <b>multimodal AI for ICU clinical decision support</b>. I integrate clinicians' egocentric vision from smart glasses to understand how clinical decisions are made, and develop action-conditioned world models of patient trajectories to decompose cross-hospital variability in multi-center EHR data.</p>
+    <p>Previously, I was an ML Engineer on the <a href="https://developer.samsung.com/health">Digital Health Team</a> at Samsung Electronics, where I developed algorithms for <a href="https://news.samsung.com/global/samsung-expands-global-availability-of-sleep-apnea-feature-on-galaxy-watch-series">Sleep Apnea</a> detection and <a href="https://www.samsung.com/us/support/answer/ANS10003657/">Sleep Staging</a>, and worked on health foundation models for diverse downstream tasks using wearable sensor data. I was also part of a Samsung-sponsored research collaboration with MIT Media Lab on <a href="https://www.media.mit.edu/projects/sleep-entrainment/overview/">Sleep Entrainment</a> and <a href="https://www.media.mit.edu/projects/AC-sleep-study/overview/">Digital Biomarkers for Sleep</a>.</p>
     <p>I completed my Master's degree at <a href="https://gsds.snu.ac.kr/">Seoul National University Graduate School of Data Science</a>, advised by Prof. <a href="https://aiot.snu.ac.kr/">Hyung-Sin Kim</a> and co-advised by Prof. <a href="https://biomed.snu.ac.kr/en/research-faculty/faculty?mode=view&profidx=23">Hyun-woo Shin</a> from Seoul National University College of Medicine.</p>
     <p>Before that, I received a Bachelor's degree in Biology and Business Administration from <a href="https://cls.snu.ac.kr/en/">Seoul National University</a>.</p>
                 <p style="text-align:center">
-                  <a href="mailto:sarahhyojin@snu.ac.kr">Email</a> &nbsp;/&nbsp;
+                  <a href="mailto:sarah.lee@hest.ethz.ch">Email</a> &nbsp;/&nbsp;
                   <a href="data/SarahLee-CV.pdf">CV</a> &nbsp;/&nbsp;
                   <a href="https://scholar.google.com/citations?user=9_K6Q8QAAAAJ&hl=en">Google Scholar</a> &nbsp;/&nbsp;
                   <a href="https://www.linkedin.com/in/sarahhyojin/">LinkedIn</a> &nbsp;/&nbsp;
@@ -68,12 +69,41 @@
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
                 <p>
-                  My research interests focus on developing computational models for personalized diagnosis and treatment, with an emphasis on deployment in real-world clinical settings. I am particularly interested in multi-modal time-series data and in building foundation models that can generalize across multiple health-related downstream tasks. While my prior work centered on sleep research, I am broadly interested in applying wearable sensing and multimodal AI to real-world clinical settings to improve patient outcomes and overall health.
+                  My research interests focus on developing algorithms for personalized diagnosis and treatment, with an emphasis on deployment in real-world clinical settings.
+                  While my prior work centered on sleep research, I am broadly interested in applying wearable sensing and multimodal AI to real-world clinical settings to improve patient outcomes and overall health.
                 </p>
               </td>
             </tr>
           </tbody></table>
     <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <tr onmouseout="watchapnea_stop()" onmouseover="watchapnea_start()">
+      <td style="padding:8px;width:20%;vertical-align:middle">
+        <div class="one">
+          <div class="two" id="watchapnea_image" style="opacity: 0;">
+            <img src='images/sleep_apnea.png' width=160>
+          </div>
+          <img src='images/sleep_apnea.png' width=160>
+        </div>
+        <script type="text/javascript">
+          function watchapnea_start() {
+            document.getElementById('watchapnea_image').style.opacity = "1";
+          }
+
+          function watchapnea_stop() {
+            document.getElementById('watchapnea_image').style.opacity = "0";
+          }
+          watchapnea_stop()
+        </script>
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        <span class="papertitle">A Lightweight Multimodal Deep Learning Framework for Generalizable Sleep Apnea Detection from Smartwatch Signals</span>
+        <br>
+        <strong>Hyojin Lee</strong>, Chaoyi Kang, Ellen Zambalde, Jongmin Choi, Hyunjun Jung
+        <br>
+        <em>SLEEP (Under Review)</em>, 2026
+      </td>
+    </tr>
+
     <tr onmouseout="vosa_stop()" onmouseover="vosa_start()">
       <td style="padding:8px;width:20%;vertical-align:middle">
         <div class="one"">
@@ -100,7 +130,7 @@
         <br>
 				Joopyo Hong, Kunmin Jang, <strong>Hyojin Lee</strong>, Hyun Keun Ahn, Hyun-Woo Shin, Hyung-Sin Kim
         <br>
-        <em>Communications Medicine (Revision)</em>, 2026
+        <em>Communications Medicine (Accepted)</em>, 2026
         <br>
         <a href="https://www.researchsquare.com/article/rs-7300086/v1">paper</a>
         <!-- /
